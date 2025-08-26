@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #red{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            border: 1px solid black;
+            padding: 5px;
+            margin: 5px;
+        }
+         #green{
+            height: 100px;
+            width: 100px;
+            background-color: green;
+            border: 1px solid black; 
+            padding: 5px;
+             margin: 5px;
+        }
+         #grey{
+            height: 100px;
+            width: 100px;
+            background-color: grey;
+            border: 1px solid black;
+             padding: 5px;
+              margin: 5px;
+        }
+         #blue{
+            height: 100px;
+            width: 100px;
+            background-color: blue;
+            border: 1px solid black;
+             padding: 5px;
+              margin: 5px;
+        }
+          #center{
+            justify-content: center;
+            display: flex;
+            position: relative;
+          }
+                    
+    </style>
+</head>
+<body>
+    <div id="center">
+    <div id="red"></div>
+    <div id="green"></div>
+    <div id="grey"></div>
+    <div id="blue"></div>
+    </div>
+
+
+    <script>
+        let red = document.querySelector('#red');
+red.onclick = ()=>{
+    
+     document.body.style.background="red";
+}
+      let green = document.querySelector('#green');
+green.onclick = ()=>{
+    
+     document.body.style.background="green";
+}
+      let grey = document.querySelector('#grey');
+grey.onclick = ()=>{
+    
+     document.body.style.background="grey";
+}
+      let blue = document.querySelector('#blue');
+blue.onclick = ()=>{
+    
+     document.body.style.background="blue";
+}
+
+    </script>
+</body>
+</html>
